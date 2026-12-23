@@ -1,6 +1,6 @@
 # IIOT Quiz Website
 
-A production-ready quiz web app generated from your 3 IIOT PDF assignment files.
+A quiz web app for practising Industrial IoT course assignments. It has 540 questions pulled from the 2024, 2025 and 2026 assignment PDFs.
 
 ## Features
 
